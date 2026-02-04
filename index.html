@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚜️ 24/7 C&V Store ⚜️</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#0b0f1a;
+  color:#fff;
+}
+a{text-decoration:none;color:inherit}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background:#0e1424;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+nav h1{
+  color:#00ff99;
+  font-size:22px;
+}
+nav .links a{
+  margin-left:20px;
+  font-weight:bold;
+}
+
+/* HERO */
+.hero{
+  padding:70px 20px;
+  background:linear-gradient(180deg,#0e1424,#0b0f1a);
+  text-align:center;
+}
+.hero h2{
+  font-size:42px;
+  margin-bottom:10px;
+}
+.hero p{
+  font-size:18px;
+  color:#ccc;
+}
+.btn{
+  display:inline-block;
+  margin:10px;
+  padding:15px 25px;
+  border-radius:12px;
+  font-weight:bold;
+}
+.btn-buy{background:#00ff99;color:#000}
+.btn-sell{background:#ff4d4d}
+.btn-channel{background:#1f2937}
+
+/* SECCIONES */
+.section{
+  padding:50px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+.section h3{
+  text-align:center;
+  color:#00ff99;
+  font-size:28px;
+  margin-bottom:30px;
+}
+
+/* SERVICIOS */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.card{
+  background:#111827;
+  padding:25px;
+  border-radius:18px;
+  text-align:center;
+  box-shadow:0 0 15px rgba(0,255,150,.1);
+}
+
+/* TARIFAS */
+.prices{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+.price{
+  border:2px solid #00ff99;
+}
+
+/* CONTACTO */
+.contact a{
+  display:block;
+  margin:15px auto;
+  max-width:300px;
+}
+
+/* FOOTER */
+footer{
+  background:#0e1424;
+  padding:15px;
+  text-align:center;
+  color:#888;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h1>⚜️ 24/7 C&V Store ⚜️</h1>
+  <div class="links">
+    <a href="#servicios">Servicios</a>
+    <a href="#tarifas">Tarifas</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>Compra y Venta de Cripto 24/7</h2>
+  <p>Rápido • Seguro • Confiable</p>
+
+  <a class="btn btn-buy" href="https://t.me/compra_ventacanalesygrupos">💰 Comprar USDT</a>
+  <a class="btn btn-sell" href="https://t.me/compra_ventacanalesygrupos">🔻 Vender Cripto</a>
+  <a class="btn btn-channel" href="https://whatsapp.com/channel/0029VbBjPE13QxRzPSdL273T">📢 Canal WhatsApp</a>
+</section>
+
+<!-- SERVICIOS -->
+<section class="section" id="servicios">
+  <h3>🚀 Nuestros Servicios</h3>
+
+  <div class="services">
+    <div class="card">
+      <h4>💱 Compra & Venta</h4>
+      <p>USDT • BTC • Criptomonedas</p>
+    </div>
+    <div class="card">
+      <h4>📲 Recargas</h4>
+      <p>Saldo móvil rápido y seguro</p>
+    </div>
+    <div class="card">
+      <h4>📢 Publicidad</h4>
+      <p>Promoción en canales top</p>
+    </div>
+    <div class="card">
+      <h4>⚡ Atención 24/7</h4>
+      <p>Soporte siempre activo</p>
+    </div>
+  </div>
+</section>
+
+<!-- TARIFAS -->
+<section class="section" id="tarifas">
+  <h3>💰 Tarifas de Publicidad</h3>
+
+  <div class="prices">
+    <div class="card price">
+      <h4>100 seg</h4>
+      <p>200 CUP</p>
+    </div>
+    <div class="card price">
+      <h4>300 seg</h4>
+      <p>350 CUP</p>
+    </div>
+    <div class="card price">
+      <h4>500 seg</h4>
+      <p>500 CUP</p>
+    </div>
+    <div class="card price">
+      <h4>1K seg</h4>
+      <p>900 CUP</p>
+    </div>
+  </div>
+
+  <br>
+  <p style="text-align:center">
+    🔥 Canales Grandes 30 min → <b>700 CUP</b><br>
+    🔥 Canales Pequeños 30 min → <b>400 CUP</b><br>
+    💎 Paquete Completo → <b>2000 CUP</b>
+  </p>
+</section>
+
+<!-- CONTACTO -->
+<section class="section contact" id="contacto">
+  <h3>📲 Contacto Oficial</h3>
+
+  <a class="btn btn-buy" href="https://t.me/compra_ventacanalesygrupos">
+    📩 Telegram Oficial
+  </a>
+
+  <a class="btn btn-channel" href="https://wa.me/5355980753">
+    💬 WhatsApp +53 55980753
+  </a>
+</section>
+
+<footer>
+  © 2026 ⚜️ 24/7 C&V Store ⚜️ | Cripto Negocios 24/7
+</footer>
+
+</body>
+</html>
